@@ -1,0 +1,57 @@
+:root{
+	--bg: #0f172a;
+	--card: #0b1220;
+	--accent: #7c3aed;
+	--muted: #9aa4b2;
+	--glass: rgba(255,255,255,0.04);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+	margin:0;
+	font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	background: linear-gradient(160deg,#071029 0%, #0f172a 60%);
+	color:#e6eef8;
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	justify-content:flex-start;
+	padding:32px 16px;
+}
+
+header{text-align:center;margin-bottom:18px}
+header h1{margin:0;font-size:2rem;letter-spacing:0.4px}
+.subtitle{margin:6px 0 0;color:var(--muted);font-size:0.95rem}
+
+main{max-width:720px;width:100%;display:flex;flex-direction:column;align-items:center}
+.card{
+	background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+	border:1px solid rgba(255,255,255,0.04);
+	padding:28px;
+	border-radius:12px;
+	width:100%;
+	box-shadow: 0 6px 24px rgba(2,6,23,0.6);
+	transition:transform .22s cubic-bezier(.2,.9,.3,1), box-shadow .22s;
+}
+.card:active{transform:translateY(2px)}
+.card p{font-size:1.25rem;margin:0 0 8px}
+.meta{color:var(--muted);font-size:0.9rem}
+
+.controls{display:flex;gap:12px;margin-top:18px}
+button{
+	background:linear-gradient(180deg,var(--accent),#5b21b6);
+	border:0;color:white;padding:10px 16px;border-radius:10px;font-weight:600;cursor:pointer;
+	box-shadow:0 6px 14px rgba(92,33,182,0.18);transition:transform .12s,opacity .12s
+}
+button:hover{transform:translateY(-2px)}
+button:active{transform:translateY(1px)}
+
+footer{margin-top:26px;color:var(--muted);font-size:0.85rem}
+
+@media (max-width:520px){
+	.card p{font-size:1rem}
+	header h1{font-size:1.4rem}
+	.controls{flex-direction:column;width:100%}
+	button{width:100%}
+}
